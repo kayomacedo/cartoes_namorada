@@ -124,9 +124,66 @@
     {"id":97,"category":"amor","text":"Eu adoro quando você me escolhe, mesmo sem perceber.","image":"https://images.unsplash.com/photo-1522199755839-a2bacb67c546"},
     {"id":98,"category":"tecnologia","text":"Pense. Crie. Melhore. Evolua.", "image":"https://images.unsplash.com/photo-1518770660439-4636190af475"},
     {"id":99,"category":"valorant","text":"Você é mais forte do que imagina — acredite no processo.","image":"https://images.unsplash.com/photo-1605731990724-73a289c0c02c"},
-    {"id":100,"category":"amor","text":"Se existir um futuro perfeito, ele tem você nele.","image":"https://images.unsplash.com/photo-1544025162-d76694265947"}
+    {"id":100,"category":"amor","text":"Se existir um futuro perfeito, ele tem você nele.","image":"https://images.unsplash.com/photo-1544025162-d76694265947"},
+    {"id":101,"category":"viagem","text":"Viajar é colecionar pedaços do mundo dentro da gente.","image":"https://images.unsplash.com/photo-1507525428034-b723cf961d3e"},
 
+  {"id":102,"category":"viagem","text":"O melhor destino é sempre onde sua alma respira mais fundo.","image":"https://images.unsplash.com/photo-1502920917128-1aa500764b84"},
 
+  {"id":103,"category":"viagem","text":"Um passaporte cheio é um coração cheio.","image":"https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"},
+
+  {"id":104,"category":"viagem","text":"Se perder faz parte. Se encontrar também.","image":"https://images.unsplash.com/photo-1519681393784-d120267933ba"},
+
+  {"id":105,"category":"viagem","text":"Viajar é descobrir que o mundo é maior do que qualquer medo.","image":"https://images.unsplash.com/photo-1491557345352-5929e343eb89"},
+
+  {"id":106,"category":"viagem","text":"Um bom destino renova até as partes que você esqueceu que existiam.","image":"https://images.unsplash.com/photo-1469854523086-cc02fe5d8800"},
+
+  {"id":107,"category":"viagem","text":"Alguns lugares não são destinos — são curas.","image":"https://images.unsplash.com/photo-1469474968028-56623f02e42e"},
+
+  {"id":108,"category":"viagem","text":"Viajar te completa no silêncio e no barulho das novas histórias.","image":"https://images.unsplash.com/photo-1469474968028-56623f02e42e"},
+
+  {"id":109,"category":"viagem","text":"A vida é curta. O mundo é enorme. Vá.","image":"https://images.unsplash.com/photo-1464822759023-fed622ff2c3b"},
+
+  {"id":110,"category":"viagem","text":"Mudar de lugar muda a gente também.","image":"https://images.unsplash.com/photo-1500375592092-40eb2168fd21"},
+
+  {"id":111,"category":"viagem","text":"O pôr do sol fica mais bonito quando não tem hora pra voltar.","image":"https://images.unsplash.com/photo-1494783367193-149034c05e8f"},
+
+  {"id":112,"category":"viagem","text":"Viajar te ensina o tipo de paz que não cabe em palavras.","image":"https://images.unsplash.com/photo-1491553895911-0055eca6402d"},
+
+  {"id":113,"category":"viagem","text":"Boas viagens deixam marcas melhores que fotografias.","image":"https://images.unsplash.com/photo-1473625247510-8ceb1760943f"},
+
+  {"id":114,"category":"viagem","text":"Às vezes tudo que falta é uma mala pronta e coragem.","image":"https://images.unsplash.com/photo-1469854523086-cc02fe5d8800"},
+
+  {"id":115,"category":"viagem","text":"Lugares novos despertam versões novas de nós.","image":"https://images.unsplash.com/photo-1470770841072-f978cf4d019e"},
+
+  {"id":116,"category":"viagem","text":"Seja turista do mundo e protagonista da sua jornada.","image":"https://images.unsplash.com/photo-1500534314209-a25ddb2bd429"},
+
+  {"id":117,"category":"viagem","text":"Viajar é viver várias vidas em uma só.","image":"https://images.unsplash.com/photo-1472214103451-9374bd1c798e"},
+
+  {"id":118,"category":"viagem","text":"O destino importa, mas o caminho ensina mais.","image":"https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"},
+
+  {"id":119,"category":"viagem","text":"O mundo é grande demais pra ficar sempre no mesmo ponto.","image":"https://images.unsplash.com/photo-1500048993953-d23a436266cf"},
+
+  {"id":120,"category":"viagem","text":"Viajar te mostra que todo lugar guarda um pedaço de você.","image":"https://images.unsplash.com/photo-1519817650390-64a93db511aa"},
+
+  {"id":121,"category":"viagem","text":"As melhores histórias começam com um bilhete só de ida.","image":"https://images.unsplash.com/photo-1470083399659-7edb752a0d7f"},
+
+  {"id":122,"category":"viagem","text":"Em cada viagem, uma nova chance de recomeçar.","image":"https://images.unsplash.com/photo-1470337458703-46ad1756a187"},
+
+  {"id":123,"category":"viagem","text":"O mundo espera quem tem vontade de descobri-lo.","image":"https://images.unsplash.com/photo-1483683804023-6ccdb62f86ef"},
+
+  {"id":124,"category":"viagem","text":"Existe liberdade em colocar os pés num lugar desconhecido.","image":"https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"},
+
+  {"id":125,"category":"viagem","text":"O mapa é só um começo. O resto é coragem.","image":"https://images.unsplash.com/photo-1500534314209-a25ddb2bd429"},
+
+  {"id":126,"category":"viagem","text":"Viajar é se reencontrar em cada rota.","image":"https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1"},
+
+  {"id":127,"category":"viagem","text":"Alguns lugares abraçam a gente sem usar braços.","image":"https://images.unsplash.com/photo-1473625247510-8ceb1760943f"},
+
+  {"id":128,"category":"viagem","text":"O horizonte guarda os melhores segredos.","image":"https://images.unsplash.com/photo-1491557345352-5929e343eb89"},
+
+  {"id":129,"category":"viagem","text":"Viajar te mostra que a vida é muito maior do que parece.","image":"https://images.unsplash.com/photo-1501785888041-af3ef285b470"},
+
+  {"id":130,"category":"viagem","text":"Carregue menos malas e mais sensações.","image":"https://images.unsplash.com/photo-1500375592092-40eb2168fd21"}
     
   ]
 }
