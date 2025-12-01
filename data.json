@@ -1,20 +1,132 @@
-[
-  {
-    "id": 1,
-    "titulo": "Bom dia, amor",
-    "mensagem": "Só passando pra dizer que você é a melhor parte do meu dia ☀️",
-    "imagem": null
-  },
-  {
-    "id": 2,
-    "titulo": "Saudades",
-    "mensagem": "Hoje deu vontade de largar tudo e ir te abraçar ❤️",
-    "imagem": null
-  },
-  {
-    "id": 3,
-    "titulo": "Você é incrível",
-    "mensagem": "Só lembrando que você manda bem em tudo que faz. Eu tenho muito orgulho de você ✨",
-    "imagem": null
-  }
-]
+{
+  "cards": [
+    {"id":1,"category":"amor","text":"Você é meu lugar favorito.","image":"https://images.unsplash.com/photo-1544025162-d76694265947"},
+    {"id":2,"category":"tecnologia","text":"A tecnologia só faz sentido quando melhora a vida das pessoas.","image":"https://images.unsplash.com/photo-1518770660439-4636190af475"},
+    {"id":3,"category":"valorant","text":"A mira melhora, mas a disciplina vence partidas.","image":"https://images.unsplash.com/photo-1614727222627-b954f8b606f3"},
+    {"id":4,"category":"amor","text":"Cada detalhe seu deixa meu dia mais bonito.","image":"https://images.unsplash.com/photo-1520763185298-1b434c6daa4c"},
+    {"id":5,"category":"tecnologia","text":"Seu código pode até compilar, mas seu potencial compila muito mais.","image":"https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7"},
+    {"id":6,"category":"valorant","text":"Confie na calma — ela ganha mais rounds que a pressa.","image":"https://images.unsplash.com/photo-1603988363607-e1e4a66962be"},
+    {"id":7,"category":"amor","text":"Com você, tudo parece no lugar certo.","image":"https://images.unsplash.com/photo-1500648767791-00dcc994a43e"},
+    {"id":8,"category":"tecnologia","text":"Programar é transformar imaginação em realidade.", "image":"https://images.unsplash.com/photo-1519389950473-47ba0277781c"},
+    {"id":9,"category":"valorant","text":"No Valorant, como na vida, estratégia vale mais que força.","image":"https://images.unsplash.com/photo-1605731990724-73a289c0c02c"},
+    {"id":10,"category":"amor","text":"Seu abraço é onde meu mundo faz sentido.","image":"https://images.unsplash.com/photo-1522199755839-a2bacb67c546"},
+
+    {"id":11,"category":"tecnologia","text":"A melhor linguagem de programação é aquela que resolve seu problema.","image":"https://images.unsplash.com/photo-1518770660439-4636190af475"},
+    {"id":12,"category":"valorant","text":"Um bom agente não vence sozinho — um bom time vence sempre.","image":"https://images.unsplash.com/photo-1614727222627-b954f8b606f3"},
+    {"id":13,"category":"amor","text":"Eu escolheria você em qualquer universo.","image":"https://images.unsplash.com/photo-1500648767791-00dcc994a43e"},
+    {"id":14,"category":"tecnologia","text":"Grandes sistemas nascem de pequenas ideias bem implementadas.","image":"https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7"},
+    {"id":15,"category":"valorant","text":"O round só acaba quando a sua coragem acaba.","image":"https://images.unsplash.com/photo-1603988363607-e1e4a66962be"},
+
+    {"id":16,"category":"amor","text":"Seu sorriso acalma até meus dias ruins.","image":"https://images.unsplash.com/photo-1520763185298-1b434c6daa4c"},
+    {"id":17,"category":"tecnologia","text":"Falhas são apenas versões inacabadas do sucesso.","image":"https://images.unsplash.com/photo-1519389950473-47ba0277781c"},
+    {"id":18,"category":"valorant","text":"Treine sua mente, não apenas sua mira.","image":"https://images.unsplash.com/photo-1605731990724-73a289c0c02c"},
+
+    {"id":19,"category":"amor","text":"Você é a minha notificação favorita.","image":"https://images.unsplash.com/photo-1544025162-d76694265947"},
+    {"id":20,"category":"tecnologia","text":"Um debug bem feito é uma vitória pessoal.","image":"https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7"},
+
+    {"id":21,"category":"valorant","text":"Quem joga com calma joga melhor.","image":"https://images.unsplash.com/photo-1603988363607-e1e4a66962be"},
+    {"id":22,"category":"amor","text":"Se existe uma versão melhor de mim, ela aparece quando estou com você.","image":"https://images.unsplash.com/photo-1522199755839-a2bacb67c546"},
+    {"id":23,"category":"tecnologia","text":"Um bom developer não desiste — ele refatora.","image":"https://images.unsplash.com/photo-1518770660439-4636190af475"},
+    {"id":24,"category":"valorant","text":"Não é seu agente: é sua mentalidade.","image":"https://images.unsplash.com/photo-1614727222627-b954f8b606f3"},
+    {"id":25,"category":"amor","text":"Te amar é fácil como respirar.","image":"https://images.unsplash.com/photo-1500648767791-00dcc994a43e"},
+
+    { "id":26, "category":"tecnologia","text":"Grandes ideias começam com pequenos commits.","image":"https://images.unsplash.com/photo-1519389950473-47ba0277781c"},
+    { "id":27, "category":"valorant","text":"Quem domina o mental domina o jogo.","image":"https://images.unsplash.com/photo-1605731990724-73a289c0c02c"},
+    { "id":28, "category":"amor","text":"Você é poesia em um mundo cheio de ruído.","image":"https://images.unsplash.com/photo-1544025162-d76694265947"},
+
+    { "id":29, "category":"tecnologia","text":"Automatize o que cansa, dedique energia ao que importa.","image":"https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7"},
+    { "id":30, "category":"valorant","text":"Cada round é uma chance nova — jogue como se fosse o último.","image":"https://images.unsplash.com/photo-1603988363607-e1e4a66962be"},
+
+    { "id":31, "category": "amor", "text": "Tenho sorte por te ter em todas as versões que sou.", "image": "https://images.unsplash.com/photo-1520763185298-1b434c6daa4c" },
+
+    { "id":32, "category": "tecnologia", "text": "A inovação nasce da coragem de tentar algo novo.", "image": "https://images.unsplash.com/photo-1518770660439-4636190af475" },
+    { "id":33, "category": "valorant", "text": "Consistência vence habilidade bruta.", "image": "https://images.unsplash.com/photo-1614727222627-b954f8b606f3" },
+
+    { "id":34, "category": "amor", "text": "Meu coração sorri quando te vê online.", "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e" },
+    { "id":35, "category": "tecnologia", "text": "Seu futuro é tão escalável quanto seus sonhos.", "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c" },
+    { "id":36, "category": "valorant", "text": "A calma é sua arma secreta.", "image": "https://images.unsplash.com/photo-1605731990724-73a289c0c02c" },
+
+    { "id":37, "category": "amor", "text": "Você deixa tudo mais bonito sem esforço.", "image": "https://images.unsplash.com/photo-1522199755839-a2bacb67c546" },
+    { "id":38, "category": "tecnologia", "text": "O erro é só o começo do acerto.", "image": "https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7" },
+    { "id":39, "category": "valorant", "text": "A paciência vence o tilt.", "image": "https://images.unsplash.com/photo-1603988363607-e1e4a66962be" },
+
+    { "id":40, "category": "amor", "text": "Tem dias que só você me salva.", "image": "https://images.unsplash.com/photo-1544025162-d76694265947" },
+
+    { "id":41, "category": "tecnologia", "text": "Sua mente cria coisas incríveis — confie nisso.", "image": "https://images.unsplash.com/photo-1518770660439-4636190af475" },
+
+    { "id":42, "category": "valorant", "text": "Jogue com propósito, não com pressa.", "image": "https://images.unsplash.com/photo-1605731990724-73a289c0c02c" },
+
+    { "id":43, "category": "amor", "text": "Eu gosto de você até nos seus bugs.", "image": "https://images.unsplash.com/photo-1520763185298-1b434c6daa4c" },
+
+    { "id":44, "category": "tecnologia", "text": "O mundo muda quando você cria algo novo.", "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c" },
+
+    { "id":45, "category": "valorant", "text": "Não é sobre ganhar — é sobre evoluir a cada round.", "image": "https://images.unsplash.com/photo-1614727222627-b954f8b606f3" },
+
+    { "id":46, "category": "amor", "text": "Nada supera a paz que você me traz.", "image": "https://images.unsplash.com/photo-1522199755839-a2bacb67c546" },
+
+    { "id":47, "category": "tecnologia", "text": "O amanhã é construído com o que você cria hoje.", "image": "https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7" },
+
+    { "id":48, "category": "valorant", "text": "Domine sua mente e domine o jogo.", "image": "https://images.unsplash.com/photo-1605731990724-73a289c0c02c" },
+
+    { "id":49, "category": "amor", "text": "Se amar dá XP, eu já tô no nível máximo contigo.", "image": "https://images.unsplash.com/photo-1544025162-d76694265947" },
+
+    { "id":50, "category": "tecnologia", "text": "Seu cérebro é uma máquina poderosa — nunca duvide disso.", "image": "https://images.unsplash.com/photo-1518770660439-4636190af475" },
+    {"id":51,"category":"valorant","text":"Treinar é bom. Treinar com propósito é melhor ainda.","image":"https://images.unsplash.com/photo-1603988363607-e1e4a66962be"},
+    {"id":52,"category":"amor","text":"Você é a minha calma no caos.","image":"https://images.unsplash.com/photo-1520763185298-1b434c6daa4c"},
+    {"id":53,"category":"tecnologia","text":"Se der erro, é sinal de que você está tentando evoluir.","image":"https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7"},
+    {"id":54,"category":"valorant","text":"Jogar bem é consequência de pensar bem.","image":"https://images.unsplash.com/photo-1605731990724-73a289c0c02c"},
+    {"id":55,"category":"amor","text":"Eu te escolheria até nos dias em que esqueço de me escolher.","image":"https://images.unsplash.com/photo-1544025162-d76694265947"},
+    {"id":56,"category":"tecnologia","text":"A criatividade é o combustível dos grandes desenvolvedores.","image":"https://images.unsplash.com/photo-1519389950473-47ba0277781c"},
+    {"id":57,"category":"valorant","text":"Rotacionar na hora certa vence partidas.","image":"https://images.unsplash.com/photo-1614727222627-b954f8b606f3"},
+    {"id":58,"category":"amor","text":"Você faz meu coração dar alt+tab direto pra você.","image":"https://images.unsplash.com/photo-1522199755839-a2bacb67c546"},
+    {"id":59,"category":"tecnologia","text":"Um dia sem aprender é um dia perdido no mundo tech.","image":"https://images.unsplash.com/photo-1518770660439-4636190af475"},
+    {"id":60,"category":"valorant","text":"Quem se adapta vence — tanto no jogo quanto na vida.","image":"https://images.unsplash.com/photo-1603988363607-e1e4a66962be"},
+
+    {"id":61,"category":"amor","text":"Você é meu bug favorito pra resolver.","image":"https://images.unsplash.com/photo-1500648767791-00dcc994a43e"},
+    {"id":62,"category":"tecnologia","text":"Seu código não precisa ser perfeito — só evoluir um pouco todo dia.","image":"https://images.unsplash.com/photo-1519389950473-47ba0277781c"},
+    {"id":63,"category":"valorant","text":"Jogue com estratégia, não com pressa.","image":"https://images.unsplash.com/photo-1605731990724-73a289c0c02c"},
+    {"id":64,"category":"amor","text":"Mesmo nos dias cinzas, você é meu pedaço de céu.","image":"https://images.unsplash.com/photo-1544025162-d76694265947"},
+    {"id":65,"category":"tecnologia","text":"A cada erro, um novo aprendizado escondido.","image":"https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7"},
+    {"id":66,"category":"valorant","text":"No fim, tudo é sobre confiança.","image":"https://images.unsplash.com/photo-1614727222627-b954f8b606f3"},
+    {"id":67,"category":"amor","text":"Eu gosto de você de um jeito que nem patch resolve.","image":"https://images.unsplash.com/photo-1520763185298-1b434c6daa4c"},
+    {"id":68,"category":"tecnologia","text":"Seja curioso. A tecnologia ama curiosos.","image":"https://images.unsplash.com/photo-1518770660439-4636190af475"},
+    {"id":69,"category":"valorant","text":"Aperte pause. Respire. Foque. Agora sim, avance.","image":"https://images.unsplash.com/photo-1603988363607-e1e4a66962be"},
+    {"id":70,"category":"amor","text":"Você é a parte bonita das coisas simples.","image":"https://images.unsplash.com/photo-1522199755839-a2bacb67c546"},
+
+    {"id":71,"category":"tecnologia","text":"Seu potencial é mais infinito que loops recursivos.","image":"https://images.unsplash.com/photo-1519389950473-47ba0277781c"},
+    {"id":72,"category":"valorant","text":"A paciência faz você enxergar o que o rush não deixa.","image":"https://images.unsplash.com/photo-1605731990724-73a289c0c02c"},
+    {"id":73,"category":"amor","text":"Você toca minha alma com a leveza de um clique.","image":"https://images.unsplash.com/photo-1544025162-d76694265947"},
+    {"id":74,"category":"tecnologia","text":"Não existe linha de chegada para quem ama aprender.","image":"https://images.unsplash.com/photo-1518770660439-4636190af475"},
+    {"id":75,"category":"valorant","text":"Seja estratégico: escolha suas batalhas com sabedoria.","image":"https://images.unsplash.com/photo-1614727222627-b954f8b606f3"},
+    {"id":76,"category":"amor","text":"Eu te amo até nos prints que você me manda.","image":"https://images.unsplash.com/photo-1520763185298-1b434c6daa4c"},
+    {"id":77,"category":"tecnologia","text":"Quem domina a lógica domina o mundo.","image":"https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7"},
+    {"id":78,"category":"valorant","text":"Reconhecer seus erros é o maior buff que você pode receber.","image":"https://images.unsplash.com/photo-1603988363607-e1e4a66962be"},
+    {"id":79,"category":"amor","text":"Você melhora tudo ao redor só por existir.","image":"https://images.unsplash.com/photo-1522199755839-a2bacb67c546"},
+    {"id":80,"category":"tecnologia","text":"A mente que se abre ao conhecimento nunca volta ao tamanho original.","image":"https://images.unsplash.com/photo-1519389950473-47ba0277781c"},
+
+    {"id":81,"category":"valorant","text":"Cada round é uma chance nova de fazer diferente.","image":"https://images.unsplash.com/photo-1605731990724-73a289c0c02c"},
+    {"id":82,"category":"amor","text":"Seu olhar vale mais que qualquer highlight.","image":"https://images.unsplash.com/photo-1544025162-d76694265947"},
+    {"id":83,"category":"tecnologia","text":"Soluções simples podem resolver problemas complexos.","image":"https://images.unsplash.com/photo-1518770660439-4636190af475"},
+    {"id":84,"category":"valorant","text":"A mira é treinável. A mente é moldável. A vitória é possível.","image":"https://images.unsplash.com/photo-1603988363607-e1e4a66962be"},
+    {"id":85,"category":"amor","text":"Se existe um bug no amor, é não ter te encontrado antes.","image":"https://images.unsplash.com/photo-1520763185298-1b434c6daa4c"},
+    {"id":86,"category":"tecnologia","text":"Um bom dev não sabe tudo — sabe onde procurar.","image":"https://images.unsplash.com/photo-1519389950473-47ba0277781c"},
+    {"id":87,"category":"valorant","text":"Não tema perder. Teme não tentar.","image":"https://images.unsplash.com/photo-1614727222627-b954f8b606f3"},
+    {"id":88,"category":"amor","text":"Gosto de você até quando não faz sentido.","image":"https://images.unsplash.com/photo-1522199755839-a2bacb67c546"},
+    {"id":89,"category":"tecnologia","text":"Nunca subestime o poder de um update bem feito.","image":"https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7"},
+    {"id":90,"category":"valorant","text":"O foco é seu melhor agente.","image":"https://images.unsplash.com/photo-1603988363607-e1e4a66962be"},
+
+    {"id":91,"category":"amor","text":"O mundo fica mais gentil ao seu lado.","image":"https://images.unsplash.com/photo-1544025162-d76694265947"},
+    {"id":92,"category":"tecnologia","text":"A tecnologia evolui — você também.","image":"https://images.unsplash.com/photo-1519389950473-47ba0277781c"},
+    {"id":93,"category":"valorant","text":"Desacelere sua mente e acelere sua precisão.","image":"https://images.unsplash.com/photo-1614727222627-b954f8b606f3"},
+    {"id":94,"category":"amor","text":"Eu te admiro tanto quanto você nem imagina.","image":"https://images.unsplash.com/photo-1520763185298-1b434c6daa4c"},
+    {"id":95,"category":"tecnologia","text":"Seu conhecimento é sua maior skill.","image":"https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7"},
+    {"id":96,"category":"valorant","text":"A confiança é metade da vitória.","image":"https://images.unsplash.com/photo-1603988363607-e1e4a66962be"},
+    {"id":97,"category":"amor","text":"Eu adoro quando você me escolhe, mesmo sem perceber.","image":"https://images.unsplash.com/photo-1522199755839-a2bacb67c546"},
+    {"id":98,"category":"tecnologia","text":"Pense. Crie. Melhore. Evolua.", "image":"https://images.unsplash.com/photo-1518770660439-4636190af475"},
+    {"id":99,"category":"valorant","text":"Você é mais forte do que imagina — acredite no processo.","image":"https://images.unsplash.com/photo-1605731990724-73a289c0c02c"},
+    {"id":100,"category":"amor","text":"Se existir um futuro perfeito, ele tem você nele.","image":"https://images.unsplash.com/photo-1544025162-d76694265947"}
+
+
+    
+  ]
+}
